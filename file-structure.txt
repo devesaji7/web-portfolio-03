@@ -9,7 +9,6 @@ PROJECT STRUCTURE
 CONTRIBUTING.md
 LICENSE
 README.md
-_sheet.jpg
 config/portfolio.config.ts
 config/seo.config.ts
 config/theme.config.ts
@@ -21,10 +20,12 @@ content/work/fieldnote-design-system.md
 content/work/harbor-goods-checkout.md
 content/work/ledgerline-payouts.md
 content/work/monsoon-tea-identity.md
-docs/screenshots/case-study.jpg
-docs/screenshots/home-dark.jpg
-docs/screenshots/home-light.jpg
-docs/screenshots/home-mobile.jpg
+docs/readme/credit-card.svg
+docs/readme/divider.svg
+docs/readme/features.svg
+docs/readme/hero.svg
+docs/screenshots/desktop-home.png
+docs/screenshots/mobile-home.png
 drizzle.config.json
 eslint.config.mjs
 finally-guide.txt
