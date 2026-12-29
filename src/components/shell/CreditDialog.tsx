@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
-import { faArrowUpRightFromSquare, faCode, faSliders, faXmark } from "@fortawesome/free-solid-svg-icons";
+import { faArrowUpRightFromSquare, faCode, faXmark } from "@fortawesome/free-solid-svg-icons";
 import type { AtelierCredit } from "@/lib/core/atelier-tokens";
 import { Dialog } from "../ui/Dialog";
 import { Icon } from "../ui/Icon";
@@ -41,7 +41,7 @@ export function CreditDialog({ credit, checksum }: { credit: AtelierCredit; chec
               <Icon icon={faCode} /> Use This Template
             </a>
             <a className="btn" href={credit.studio} target="_blank" rel="noreferrer">
-              <Icon icon={faSliders} /> Open Config Studio
+              <Icon icon={faArrowUpRightFromSquare} /> Creator Profile
             </a>
           </div>
           <div className="mt-6 flex gap-1">
