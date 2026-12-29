@@ -1,9 +1,9 @@
 const SEALED_IDENTITY =
-  "9JyLt92YuIWdoRXan9yL6MHc0RHaiojIlNmc192ciwiIv02bj5SZsBXbhhXZv8iOzBHd0hmI6IybpRWd0NnIsIicllGblRXQgUGbpR3YhRlI6ISZ0FGbw1WZ0JCLiI3boRXdh1icllGblRXYAJiOiUGbk5WYoJCLiI3boRXdBBSZ0FGbw1WZUBicllGblRXQiojIl1WYuJye";
+  "==QfiMDMt8Was9mZ0J3bw1iYld3L3kmahNXZ2VGZv02bj5iY1hGdpd2LvozcwRHdoJiOiU2YyV3bzJCLiEGa0lmahNnbhh2clh2Lt92YuIWdoRXan9yL6MHc0RHaiojIvlGZ1R3ciwiIyVWasVGdBBSZslGdjFGViojIlRXYsBXblRnIsISYoRXaqF2cuFGazVGaAJiOiUGbk5WYoJCLi4WYoNXZIBSYoRXaqF2UiojIl1WYuJye";
 
-const SEALED_CHECKSUM = 0x19466679;
+const SEALED_CHECKSUM = 0x1ca276ea;
 
-const SEALED_RHYTHM = [26177, 51279, 6541, 41939, 37966] as const;
+const SEALED_RHYTHM = [30418, 19037, 35279, 20955, 51727] as const;
 
 export type AtelierCredit = {
   name: string;
@@ -68,7 +68,7 @@ export function creatorBanner(): string {
     `  Template      : ${credit.template}`,
     `  Creator       : ${credit.name} (${credit.handle})`,
     `  Source        : ${credit.source}`,
-    `  Config Studio : ${credit.studio}`,
+    `  Profile       : ${credit.studio}`,
     "  License       : MIT",
     `  Integrity     : fnv1a-${checksum}`,
     "-->",

@@ -121,8 +121,7 @@ Add entries to `shippedProjects`. On every build the extractor reads each page's
 
 ### Config Studio
 
-<!-- Owner slot: replace the link below with your own external configurator URL. -->
-This template reserves one slot for an external Config Studio — an owner-side generator that lives outside the repository. Point the link here once your generator is published; until then, edit the three config files above directly.
+The shell's credit dialog links to the creator profile and the template source (both sealed in `src/lib/core/atelier-tokens.ts` — see Creator Credit below). This template also reserves a slot for an external Config Studio — an owner-side generator that lives outside the repository. Until yours is published, edit the three config files above directly.
 
 ## Deploy
 
@@ -154,7 +153,7 @@ Set `NEXT_PUBLIC_SITE_URL` (or the repo variable `SITE_URL`) to your production 
   <i>Graphic Designer · Template Designer</i>
 </p>
 
-The creator credit is part of the shell layout and is checked at build time: it appears as a page-source banner on every generated page and a small `</>` emblem in the footer. Please keep it when you fork — it's how this template says thank you.
+The creator credit is part of the shell layout and is checked at build time: it appears as a page-source banner on every generated page and a small `</>` emblem in the footer. The sealed payload in `src/lib/core/atelier-tokens.ts` carries the real credit — **Sajitha Heshan (@heshansajitha)**, creator profile `https://github.com/heshansajitha`, template source `https://github.com/devesaji7/web-portfolio-03` — and its checksum is tied to the layout rhythm tokens, so it cannot drift silently. `scripts/verify-atelier-core.ts` enforces it on every build. Please keep it when you fork — it's how this template says thank you.
 
 ## License
 
