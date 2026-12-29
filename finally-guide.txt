@@ -1,0 +1,40 @@
+FINAL GUIDE
+
+1. BEFORE LAUNCH
+   - Replace every sample value in config/ and content/ (names, clients, quotes, metrics, email, social links).
+   - Replace OWNER/REPO and the Config Studio link in README.md.
+   - Set NEXT_PUBLIC_SITE_URL so canonical URLs, sitemap, RSS and social cards are correct.
+   - Replace public/images/avatar.jpg with your own 400x400 portrait.
+
+2. VERIFY THE BUILD
+   npm ci
+   npx next typegen
+   npx tsc --noEmit
+   npm run build
+   npm run build:static
+   The build prints "atelier core verified" twice when the integrity gate passes.
+
+3. GITHUB PAGES
+   Push to main. In Settings > Pages choose "GitHub Actions".
+   The workflow sets the base path for project sites automatically.
+   For a custom domain: add it under Settings > Pages, set a repository variable SITE_URL
+   to https://your-domain, then re-run the workflow.
+   DNS: CNAME your subdomain to OWNER.github.io. For an apex domain use the A and AAAA
+   records listed in GitHub's Pages documentation.
+
+4. VERCEL
+   Import the repository, add NEXT_PUBLIC_SITE_URL, deploy.
+   Custom domain: Project > Settings > Domains, then create the DNS record Vercel shows.
+
+5. CLOUDFLARE PAGES
+   Workers & Pages > Create > Pages > Connect to Git.
+   Build command: npm run build     Output directory: out
+   Add NEXT_PUBLIC_SITE_URL. Custom domain: project > Custom domains.
+
+6. INQUIRY FORM
+   Set inquiry.provider to "web3forms" with web3formsKey, or "formspree" with formspreeId.
+   Leave "mailto" for no third party. Add whatsappNumber in international format to show WhatsApp.
+
+7. IF THE INTEGRITY CHECK FAILS
+   The attribution payload, checksum and layout rhythm in src/lib/core/atelier-tokens.ts
+   must agree. Restore that file from version control.
